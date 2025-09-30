@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">WellMe</string>
+    <string name="app_tagline">Your daily path to balance and wellness</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_hydration">Hydration</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Home Fragment -->
+    <string name="welcome_message">Welcome to WellMe!</string>
+    <string name="daily_summary">Daily Summary</string>
+    <string name="habits_completed">Habits Completed</string>
+    <string name="mood_today">Mood Today</string>
+    <string name="hydration_progress">Hydration Progress</string>
+    <string name="motivational_quote">Small steps, big changes.</string>
+    
+    <!-- Habits Fragment -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="enter_habit_name">Enter habit name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="completed">Completed</string>
+    <string name="not_completed">Not Completed</string>
+    
+    <!-- Mood Fragment -->
+    <string name="log_mood">Log Mood</string>
+    <string name="mood_notes">Notes (optional)</string>
+    <string name="enter_notes">Enter your thoughts...</string>
+    <string name="share_mood">Share Mood Summary</string>
+    <string name="mood_history">Mood History</string>
+    
+    <!-- Hydration Fragment -->
+    <string name="daily_goal">Daily Goal</string>
+    <string name="glasses_consumed">Glasses Consumed</string>
+    <string name="add_glass">+ Add Glass</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_interval">Reminder Interval (hours)</string>
+    
+    <!-- Settings Fragment -->
+    <string name="theme_settings">Theme</string>
+    <string name="light_theme">Light Theme</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="reset_data">Reset All Data</string>
+    <string name="about_wellme">About WellMe</string>
+    <string name="version">Version 1.0</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+</resources>

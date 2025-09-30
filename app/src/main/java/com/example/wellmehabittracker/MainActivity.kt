@@ -1,0 +1,104 @@
+package com.example.wellmehabittracker
+
+import android.content.Context
+import android.os.Bundle
+import android.view.View
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
+import com.example.wellmehabittracker.R
+import com.example.wellmehabittracker.databinding.ActivityMainBinding
+import com.example.wellmehabittracker.fragments.*
+
+/**
+ * MainActivity - The main activity that hosts all fragments
+ * Uses BottomNavigationView for navigation between 5 main sections:
+ * Home, Habits, Mood, Hydration, and Settings
+ */
+class MainActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityMainBinding
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+
+        // Check if user is logged in
+        if (!isUserLoggedIn()) {
+            hideBottomNavigation()
+            loadFragment(OnboardingFragment())
+        } else {
+            showBottomNavigation()
+            setupBottomNavigation()
+            // Load HomeFragment by default
+            if (savedInstanceState == null) {
+                loadFragment(HomeFragment())
+            }
+        }
+    }
+
+    /**
+     * Checks if user is logged in
+     * @return true if user is logged in, false otherwise
+     */
+    private fun isUserLoggedIn(): Boolean {
+        val sharedPreferences = getSharedPreferences("WellMePrefs", Context.MODE_PRIVATE)
+        return sharedPreferences.getBoolean("is_logged_in", false)
+    }
+
+    /**
+     * Hides the bottom navigation bar
+     */
+    fun hideBottomNavigation() {
+        binding.bottomNavigation.visibility = View.GONE
+    }
+
+    /**
+     * Shows the bottom navigation bar
+     */
+    fun showBottomNavigation() {
+        binding.bottomNavigation.visibility = View.VISIBLE
+    }
+
+    /**
+     * Sets up the bottom navigation with 5 tabs
+     * Each tab loads a different fragment
+     */
+    fun setupBottomNavigation() {
+        binding.bottomNavigation.setOnItemSelectedListener { item ->
+            when (item.itemId) {
+                R.id.nav_home -> {
+                    loadFragment(HomeFragment())
+                    true
+                }
+                R.id.nav_habits -> {
+                    loadFragment(HabitsFragment())
+                    true
+                }
+                R.id.nav_mood -> {
+                    loadFragment(MoodFragment())
+                    true
+                }
+                R.id.nav_hydration -> {
+                    loadFragment(HydrationFragment())
+                    true
+                }
+                R.id.nav_profile -> {
+                    loadFragment(ProfileFragment())
+                    true
+                }
+                else -> false
+            }
+        }
+    }
+
+    /**
+     * Loads the specified fragment into the main container
+     * @param fragment The fragment to display
+     */
+    private fun loadFragment(fragment: Fragment) {
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fragment_container, fragment)
+            .commit()
+    }
+}
