@@ -4,5 +4,5 @@
     <solid android:color="@color/background_light" />
     <stroke
         android:width="2dp"
-        android:color="@color/purple_primary" />
+        android:color="@color/primary_blue" />
 </shape>

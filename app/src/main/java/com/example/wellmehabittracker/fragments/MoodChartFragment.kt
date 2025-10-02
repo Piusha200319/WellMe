@@ -65,9 +65,10 @@ class MoodChartFragment : Fragment() {
                 val moodJson = jsonArray.getJSONObject(i)
                 val moodEntry = MoodEntry(
                     id = moodJson.getString("id"),
-                    mood = moodJson.getString("mood"),
-                    notes = moodJson.getString("notes"),
-                    time = moodJson.getString("time"),
+                    emoji = moodJson.optString("emoji", moodJson.optString("mood", "😊")),
+                    name = moodJson.optString("name", "Great"),
+                    notes = moodJson.optString("notes", ""),
+                    timestamp = moodJson.optString("timestamp", moodJson.optString("time", "")),
                     date = moodJson.getString("date")
                 )
                 moodEntries.add(moodEntry)
@@ -145,7 +146,7 @@ class MoodChartFragment : Fragment() {
             // Find mood entry for this date
             val moodEntry = moodEntries.find { it.date == dateKey }
             val moodValue = if (moodEntry != null) {
-                getMoodValue(moodEntry.mood)
+                getMoodValue(moodEntry.emoji)
             } else {
                 0f // No mood logged
             }

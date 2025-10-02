@@ -26,7 +26,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/app_name"
-                android:textColor="@color/purple_primary"
+                android:textColor="@color/primary_blue"
                 android:textSize="28sp"
                 android:textStyle="bold" />
 
@@ -62,10 +62,10 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="16dp"
                     android:hint="Full Name"
-                    app:boxStrokeColor="@color/purple_primary"
-                    app:hintTextColor="@color/purple_primary"
+                    app:boxStrokeColor="@color/primary_blue"
+                    app:hintTextColor="@color/primary_blue"
                     app:startIconDrawable="@drawable/ic_person"
-                    app:startIconTint="@color/purple_primary">
+                    app:startIconTint="@color/primary_blue">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/et_name"
@@ -81,10 +81,10 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="16dp"
                     android:hint="Email"
-                    app:boxStrokeColor="@color/purple_primary"
-                    app:hintTextColor="@color/purple_primary"
+                    app:boxStrokeColor="@color/primary_blue"
+                    app:hintTextColor="@color/primary_blue"
                     app:startIconDrawable="@drawable/ic_email"
-                    app:startIconTint="@color/purple_primary">
+                    app:startIconTint="@color/primary_blue">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/et_email"
@@ -100,11 +100,11 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="16dp"
                     android:hint="Password"
-                    app:boxStrokeColor="@color/purple_primary"
+                    app:boxStrokeColor="@color/primary_blue"
                     app:endIconMode="password_toggle"
-                    app:hintTextColor="@color/purple_primary"
+                    app:hintTextColor="@color/primary_blue"
                     app:startIconDrawable="@drawable/ic_lock"
-                    app:startIconTint="@color/purple_primary">
+                    app:startIconTint="@color/primary_blue">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/et_password"
@@ -120,11 +120,11 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="24dp"
                     android:hint="Confirm Password"
-                    app:boxStrokeColor="@color/purple_primary"
+                    app:boxStrokeColor="@color/primary_blue"
                     app:endIconMode="password_toggle"
-                    app:hintTextColor="@color/purple_primary"
+                    app:hintTextColor="@color/primary_blue"
                     app:startIconDrawable="@drawable/ic_lock"
-                    app:startIconTint="@color/purple_primary">
+                    app:startIconTint="@color/primary_blue">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/et_confirm_password"
@@ -140,7 +140,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Create Account"
-                    app:backgroundTint="@color/purple_primary"
+                    app:backgroundTint="@color/primary_blue"
                     app:cornerRadius="12dp" />
 
             </LinearLayout>
@@ -167,7 +167,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Back to Login"
-                app:backgroundTint="@color/purple_secondary"
+                app:backgroundTint="@color/secondary_blue"
                 app:cornerRadius="12dp" />
 
         </LinearLayout>

@@ -1,9 +1,11 @@
 package com.example.wellmehabittracker
 
 import android.content.Context
+import android.content.SharedPreferences
 import android.os.Bundle
 import android.view.View
 import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.app.AppCompatDelegate
 import androidx.fragment.app.Fragment
 import com.example.wellmehabittracker.R
 import com.example.wellmehabittracker.databinding.ActivityMainBinding
@@ -20,6 +22,10 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        
+        // Initialize theme before setting content view
+        initializeTheme()
+        
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
@@ -35,6 +41,23 @@ class MainActivity : AppCompatActivity() {
                 loadFragment(HomeFragment())
             }
         }
+    }
+
+    /**
+     * Initializes the app theme based on user preference
+     */
+    private fun initializeTheme() {
+        val sharedPreferences = getSharedPreferences("WellMePrefs", Context.MODE_PRIVATE)
+        val isDarkTheme = sharedPreferences.getBoolean("dark_theme", false)
+        
+        // Set theme without recreating activity
+        val nightMode = if (isDarkTheme) {
+            AppCompatDelegate.MODE_NIGHT_YES
+        } else {
+            AppCompatDelegate.MODE_NIGHT_NO
+        }
+        
+        AppCompatDelegate.setDefaultNightMode(nightMode)
     }
 
     /**
@@ -83,8 +106,8 @@ class MainActivity : AppCompatActivity() {
                     loadFragment(HydrationFragment())
                     true
                 }
-                R.id.nav_profile -> {
-                    loadFragment(ProfileFragment())
+                R.id.nav_settings -> {
+                    loadFragment(SettingsFragment())
                     true
                 }
                 else -> false
@@ -101,4 +124,5 @@ class MainActivity : AppCompatActivity() {
             .replace(R.id.fragment_container, fragment)
             .commit()
     }
+
 }

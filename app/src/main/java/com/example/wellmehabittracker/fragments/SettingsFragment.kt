@@ -10,6 +10,7 @@ import android.view.ViewGroup
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.fragment.app.Fragment
+import com.example.wellmehabittracker.MainActivity
 import com.example.wellmehabittracker.R
 import com.example.wellmehabittracker.databinding.FragmentSettingsBinding
 
@@ -23,6 +24,7 @@ class SettingsFragment : Fragment() {
     private val binding get() = _binding!!
     
     private lateinit var sharedPreferences: SharedPreferences
+    private var lastThemeChange: Long = 0
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -46,8 +48,15 @@ class SettingsFragment : Fragment() {
      * Sets up UI components and click listeners
      */
     private fun setupUI() {
-        // Theme toggle
+        // Theme toggle with debouncing to prevent rapid switching
         binding.switchTheme.setOnCheckedChangeListener { _, isChecked ->
+            // Prevent rapid theme switching
+            if (System.currentTimeMillis() - lastThemeChange < 500) {
+                // Reset the switch to previous state
+                binding.switchTheme.isChecked = !isChecked
+                return@setOnCheckedChangeListener
+            }
+            lastThemeChange = System.currentTimeMillis()
             toggleTheme(isChecked)
         }
         
@@ -76,20 +85,26 @@ class SettingsFragment : Fragment() {
      * @param isDarkTheme Whether to enable dark theme
      */
     private fun toggleTheme(isDarkTheme: Boolean) {
-        if (isDarkTheme) {
-            AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES)
-            binding.themeStatus.text = "Dark Theme"
-        } else {
-            AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO)
-            binding.themeStatus.text = "Light Theme"
-        }
-        
-        // Save theme preference
+        // Save theme preference first
         sharedPreferences.edit()
             .putBoolean("dark_theme", isDarkTheme)
             .apply()
         
-        Toast.makeText(context, "Theme changed. Restart app to see full changes.", Toast.LENGTH_SHORT).show()
+        // Update UI immediately
+        binding.themeStatus.text = if (isDarkTheme) "Dark Theme" else "Light Theme"
+        
+        // Apply theme using AppCompatDelegate
+        val nightMode = if (isDarkTheme) {
+            AppCompatDelegate.MODE_NIGHT_YES
+        } else {
+            AppCompatDelegate.MODE_NIGHT_NO
+        }
+        
+        // Apply theme change smoothly
+        AppCompatDelegate.setDefaultNightMode(nightMode)
+        
+        // Show toast
+        Toast.makeText(context, "Dark mode ${if (isDarkTheme) "enabled" else "disabled"}!", Toast.LENGTH_SHORT).show()
     }
 
     /**

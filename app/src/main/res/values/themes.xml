@@ -2,14 +2,14 @@
 <resources>
     <!-- Light Theme -->
     <style name="Theme.WellMeHabitTracker" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimary">@color/primary_blue</item>
         <item name="colorPrimaryVariant">@color/purple_700</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorSecondary">@color/purple_secondary</item>
+        <item name="colorSecondary">@color/secondary_blue</item>
         <item name="colorSecondaryVariant">@color/purple_700</item>
         <item name="colorOnSecondary">@color/white</item>
-        <item name="colorAccent">@color/accent_gold</item>
-        <item name="android:colorBackground">@color/background_light</item>
+        <item name="colorAccent">@color/accent_amber</item>
+        <item name="android:colorBackground">@color/primary_background</item>
         <item name="colorOnBackground">@color/text_light</item>
         <item name="colorSurface">@color/white</item>
         <item name="colorOnSurface">@color/text_light</item>
@@ -19,18 +19,45 @@
 
     <!-- Dark Theme -->
     <style name="Theme.WellMeHabitTracker.Dark" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/purple_secondary</item>
+        <item name="colorPrimary">@color/primary_blue</item>
         <item name="colorPrimaryVariant">@color/purple_700</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorSecondary">@color/purple_primary</item>
+        <item name="colorSecondary">@color/secondary_blue</item>
         <item name="colorSecondaryVariant">@color/purple_700</item>
         <item name="colorOnSecondary">@color/white</item>
-        <item name="colorAccent">@color/accent_gold</item>
+        <item name="colorAccent">@color/accent_amber</item>
         <item name="android:colorBackground">@color/background_dark</item>
         <item name="colorOnBackground">@color/text_dark</item>
-        <item name="colorSurface">@color/background_dark</item>
+        <item name="colorSurface">@color/card_background_dark</item>
         <item name="colorOnSurface">@color/text_dark</item>
         <item name="colorError">@color/teal_700</item>
         <item name="colorOnError">@color/white</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+    </style>
+
+    <!-- Dialog Theme -->
+    <style name="Theme.WellMeHabitTracker.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorSecondary">@color/secondary_blue</item>
+        <item name="colorAccent">@color/accent_amber</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorOnBackground">@color/text_light</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_light</item>
+    </style>
+
+    <!-- Full Screen Dialog Theme -->
+    <style name="FullScreenDialogTheme" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorSecondary">@color/secondary_blue</item>
+        <item name="colorAccent">@color/accent_amber</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="colorOnBackground">@color/text_light</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_light</item>
     </style>
 </resources>

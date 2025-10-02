@@ -66,6 +66,14 @@ class LoginFragment : Fragment() {
         binding.btnForgotPassword.setOnClickListener {
             navigateToForgotPassword()
         }
+        
+        binding.btnGoogleLogin.setOnClickListener {
+            performGoogleLogin()
+        }
+        
+        binding.btnFacebookLogin.setOnClickListener {
+            performFacebookLogin()
+        }
     }
 
     /**
@@ -94,12 +102,26 @@ class LoginFragment : Fragment() {
         // Check credentials (simplified for demo)
         val savedEmail = sharedPreferences.getString("user_email", "")
         val savedPassword = sharedPreferences.getString("user_password", "")
+        val tempPassword = sharedPreferences.getString("temp_password_$email", "")
+        val tempPasswordTime = sharedPreferences.getLong("temp_password_time_$email", 0)
         
-        if (email == savedEmail && password == savedPassword) {
+        // Check if temporary password is still valid (24 hours)
+        val isTempPasswordValid = !tempPassword.isNullOrEmpty() && 
+                (System.currentTimeMillis() - tempPasswordTime) < 24 * 60 * 60 * 1000
+        
+        if (email == savedEmail && (password == savedPassword || (isTempPasswordValid && password == tempPassword))) {
             // Login successful
             saveLoginState(email)
             navigateToMain()
             Toast.makeText(context, "Login successful!", Toast.LENGTH_SHORT).show()
+            
+            // Clear temporary password if used
+            if (password == tempPassword) {
+                sharedPreferences.edit()
+                    .remove("temp_password_$email")
+                    .remove("temp_password_time_$email")
+                    .apply()
+            }
         } else {
             Toast.makeText(context, "Invalid email or password", Toast.LENGTH_SHORT).show()
         }
@@ -147,6 +169,22 @@ class LoginFragment : Fragment() {
             .replace(R.id.fragment_container, ForgotPasswordFragment())
             .addToBackStack(null)
             .commit()
+    }
+
+    /**
+     * Performs Google login (simplified for demo)
+     */
+    private fun performGoogleLogin() {
+        Toast.makeText(context, "Google login coming soon!", Toast.LENGTH_SHORT).show()
+        // TODO: Implement Google Sign-In
+    }
+
+    /**
+     * Performs Facebook login (simplified for demo)
+     */
+    private fun performFacebookLogin() {
+        Toast.makeText(context, "Facebook login coming soon!", Toast.LENGTH_SHORT).show()
+        // TODO: Implement Facebook Login
     }
 
     override fun onDestroyView() {

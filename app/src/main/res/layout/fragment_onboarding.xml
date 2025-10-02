@@ -17,7 +17,7 @@
         android:background="?android:attr/selectableItemBackground"
         android:padding="8dp"
         android:text="Skip"
-        android:textColor="@color/purple_primary"
+        android:textColor="@color/primary_blue"
         android:textSize="16sp" />
 
     <!-- Content Area -->
@@ -34,7 +34,8 @@
             android:layout_width="200dp"
             android:layout_height="200dp"
             android:layout_marginBottom="32dp"
-            android:contentDescription="Onboarding illustration" />
+            android:src="@drawable/ic_wellme_logo_detailed"
+            android:contentDescription="WellMe Logo" />
 
         <!-- Title -->
         <TextView
@@ -104,7 +105,7 @@
             android:layout_marginEnd="8dp"
             android:layout_weight="1"
             android:text="Next"
-            app:backgroundTint="@color/purple_primary"
+            app:backgroundTint="@color/primary_blue"
             app:cornerRadius="12dp" />
 
     </LinearLayout>

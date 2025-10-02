@@ -7,6 +7,7 @@ import android.text.TextUtils
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.TextView
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import com.example.wellmehabittracker.R
@@ -83,20 +84,58 @@ class ForgotPasswordFragment : Fragment() {
         val savedEmail = sharedPreferences.getString("user_email", "")
         if (email == savedEmail) {
             // Email exists - simulate password reset
-            showPasswordResetSuccess()
+            simulatePasswordReset(email)
         } else {
             Toast.makeText(context, "Email not found in our system", Toast.LENGTH_SHORT).show()
         }
     }
 
     /**
+     * Simulates password reset process
+     */
+    private fun simulatePasswordReset(email: String) {
+        // Show loading state
+        binding.btnResetPassword.text = "Sending..."
+        binding.btnResetPassword.isEnabled = false
+        
+        // Simulate network delay
+        android.os.Handler(android.os.Looper.getMainLooper()).postDelayed({
+            // Generate a temporary password
+            val tempPassword = generateTemporaryPassword()
+            
+            // Save temporary password
+            sharedPreferences.edit()
+                .putString("temp_password_$email", tempPassword)
+                .putLong("temp_password_time_$email", System.currentTimeMillis())
+                .apply()
+            
+            // Show success message with temporary password
+            showPasswordResetSuccess(tempPassword)
+        }, 2000)
+    }
+
+    /**
+     * Generates a temporary password
+     */
+    private fun generateTemporaryPassword(): String {
+        val chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+        return (1..8)
+            .map { chars.random() }
+            .joinToString("")
+    }
+
+    /**
      * Shows password reset success message
      */
-    private fun showPasswordResetSuccess() {
+    private fun showPasswordResetSuccess(tempPassword: String) {
         binding.resetForm.visibility = View.GONE
         binding.successMessage.visibility = View.VISIBLE
         
-        Toast.makeText(context, "Password reset instructions sent to your email", Toast.LENGTH_LONG).show()
+        // Update success message with temporary password
+        val successText = "Your temporary password is: $tempPassword\n\nPlease use this to login and change your password."
+        binding.successMessage.findViewById<TextView>(R.id.success_text).text = successText
+        
+        Toast.makeText(context, "Temporary password generated!", Toast.LENGTH_LONG).show()
     }
 
     /**

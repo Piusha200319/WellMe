@@ -41,7 +41,7 @@
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="80dp"
                     android:layout_height="80dp"
-                    app:cardBackgroundColor="@color/purple_primary"
+                    app:cardBackgroundColor="@color/primary_blue"
                     app:cardCornerRadius="40dp"
                     app:cardElevation="2dp">
 
@@ -74,7 +74,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:text="user@example.com"
-                    android:textColor="@color/purple_primary"
+                    android:textColor="@color/primary_blue"
                     android:textSize="14sp" />
 
             </LinearLayout>
@@ -120,7 +120,7 @@
                         android:layout_height="24dp"
                         android:layout_marginEnd="16dp"
                         android:src="@drawable/ic_person"
-                        app:tint="@color/purple_primary" />
+                        app:tint="@color/primary_blue" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -167,7 +167,7 @@
                         android:layout_height="24dp"
                         android:layout_marginEnd="16dp"
                         android:src="@drawable/ic_lock"
-                        app:tint="@color/purple_primary" />
+                        app:tint="@color/primary_blue" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -243,7 +243,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="7"
-                            android:textColor="@color/purple_primary"
+                            android:textColor="@color/primary_blue"
                             android:textSize="24sp"
                             android:textStyle="bold" />
 
@@ -267,7 +267,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="23"
-                            android:textColor="@color/purple_primary"
+                            android:textColor="@color/primary_blue"
                             android:textSize="24sp"
                             android:textStyle="bold" />
 
@@ -291,7 +291,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="15"
-                            android:textColor="@color/purple_primary"
+                            android:textColor="@color/primary_blue"
                             android:textSize="24sp"
                             android:textStyle="bold" />
 
