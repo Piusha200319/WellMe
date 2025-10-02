@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle with Gradient Effect -->
+    <path
+        android:fillColor="@color/primary_blue"
+        android:pathData="M60,60m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0" />
+    
+    <!-- Outer Swirling Shapes - Deep Purple -->
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M60,20c-22,0 -40,18 -40,40c0,8 2,15 6,21c4,-6 6,-13 6,-21c0,-22 -18,-40 -40,-40z" />
+    
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M100,60c0,22 -18,40 -40,40c-8,0 -15,-2 -21,-6c6,-4 13,-6 21,-6c22,0 40,-18 40,-40z" />
+    
+    <!-- Inner Swirling Shapes - Soft Lavender -->
+    <path
+        android:fillColor="@color/secondary_blue"
+        android:pathData="M60,30c-16,0 -30,14 -30,30c0,6 2,11 5,15c3,-4 5,-9 5,-15c0,-16 -14,-30 -30,-30z" />
+    
+    <path
+        android:fillColor="@color/secondary_blue"
+        android:pathData="M90,60c0,16 -14,30 -30,30c-6,0 -11,-2 -15,-5c4,-3 9,-5 15,-5c16,0 30,-14 30,-30z" />
+    
+    <!-- Central Golden Circle - Glowing Effect -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M60,50c-5,0 -10,5 -10,10s5,10 10,10s10,-5 10,-10S65,50 60,50z" />
+    
+    <!-- Additional Swirling Elements for Dynamic Effect -->
+    <path
+        android:fillColor="@color/primary_blue"
+        android:pathData="M60,15c-25,0 -45,20 -45,45c0,10 3,19 8,26c5,-7 8,-16 8,-26c0,-25 -20,-45 -45,-45z" />
+    
+    <path
+        android:fillColor="@color/primary_blue"
+        android:pathData="M105,60c0,25 -20,45 -45,45c-10,0 -19,-3 -26,-8c7,-5 16,-8 26,-8c25,0 45,-20 45,-45z" />
+    
+</vector>
+
+

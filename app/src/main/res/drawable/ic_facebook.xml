@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    
+    <!-- Facebook F -->
+    <path
+        android:fillColor="#1877F2"
+        android:pathData="M10,2C5.6,2 2,5.6 2,10s3.6,8 8,8s8,-3.6 8,-8S14.4,2 10,2zM10,15c-2.8,0 -5,-2.2 -5,-5s2.2,-5 5,-5s5,2.2 5,5S12.8,15 10,15z" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,6h2v2h-2V6zM8,8h2v4h-2V8zM8,12h2v2h-2V12z" />
+    
+</vector>
+

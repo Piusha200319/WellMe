@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/primary_blue"
+        android:pathData="M60,60m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0" />
+    
+    <!-- Main Swirling Petal 1 - Top -->
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M60,15c-25,0 -45,20 -45,45c0,8 2,15 6,21c4,-6 6,-13 6,-21c0,-25 -20,-45 -45,-45z" />
+    
+    <!-- Main Swirling Petal 2 - Right -->
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M105,60c0,25 -20,45 -45,45c-8,0 -15,-2 -21,-6c6,-4 13,-6 21,-6c25,0 45,-20 45,-45z" />
+    
+    <!-- Main Swirling Petal 3 - Bottom -->
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M60,105c25,0 45,-20 45,-45c0,-8 -2,-15 -6,-21c-4,6 -6,13 -6,21c0,25 20,45 45,45z" />
+    
+    <!-- Main Swirling Petal 4 - Left -->
+    <path
+        android:fillColor="@color/purple_700"
+        android:pathData="M15,60c0,-25 20,-45 45,-45c8,0 15,2 21,6c-6,4 -13,6 -21,6c-25,0 -45,20 -45,45z" />
+    
+    <!-- Inner Swirling Elements - Soft Lavender -->
+    <path
+        android:fillColor="@color/secondary_blue"
+        android:pathData="M60,25c-19,0 -35,16 -35,35c0,6 2,11 5,15c3,-4 5,-9 5,-15c0,-19 -16,-35 -35,-35z" />
+    
+    <path
+        android:fillColor="@color/secondary_blue"
+        android:pathData="M95,60c0,19 -16,35 -35,35c-6,0 -11,-2 -15,-5c4,-3 9,-5 15,-5c19,0 35,-16 35,-35z" />
+    
+    <path
+        android:fillColor="@color/secondary_blue"
+        android:pathData="M60,95c19,0 35,-16 35,-35c0,-6 -2,-11 -5,-15c-3,4 -5,9 -5,15c0,19 -16,35 -35,35z" />
+    
+    <path
+        android:fillColor="@color/secondary_blue"
+        android:pathData="M25,60c0,-19 16,-35 35,-35c6,0 11,2 15,5c-4,3 -9,5 -15,5c-19,0 -35,16 -35,35z" />
+    
+    <!-- Central Golden Circle with Glow -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M60,45c-8,0 -15,7 -15,15s7,15 15,15s15,-7 15,-15S68,45 60,45z" />
+    
+    <!-- Inner Golden Ring -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M60,50c-5,0 -10,5 -10,10s5,10 10,10s10,-5 10,-10S65,50 60,50z" />
+    
+</vector>
+
+

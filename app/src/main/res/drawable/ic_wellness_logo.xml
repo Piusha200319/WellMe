@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/primary_blue"
+        android:pathData="M40,40m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    
+    <!-- Heart Symbol -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M40,25c-2.5,-5 -7.5,-7.5 -12.5,-5c-5,2.5 -7.5,7.5 -5,12.5c2.5,5 7.5,7.5 12.5,5c5,-2.5 7.5,-7.5 5,-12.5z" />
+    
+    <!-- Wellness Lines -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M25,45h30M30,50h20M35,55h10" />
+    
+</vector>
+

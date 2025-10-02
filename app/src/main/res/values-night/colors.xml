@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors -->
+    <color name="background_light">@color/background_dark</color>
+    <color name="text_light">@color/text_dark</color>
+    <color name="white">@color/card_background_dark</color>
+    <color name="black">@color/text_dark</color>
+    
+    <!-- Card backgrounds for dark mode -->
+    <color name="card_background">@color/card_background_dark</color>
+    <color name="text_secondary">@color/text_secondary_dark</color>
+    <color name="divider">@color/divider_dark</color>
+</resources>
