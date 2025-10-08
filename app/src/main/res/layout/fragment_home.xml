@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/primary_background"
+    android:background="?android:attr/colorBackground"
     android:fillViewport="true">
 
     <LinearLayout
@@ -16,6 +16,7 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
             android:layout_marginBottom="20dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
@@ -31,7 +32,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Good Morning"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="16sp" />
 
                 <TextView
@@ -48,7 +49,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="14sp" />
 
             </LinearLayout>
@@ -82,7 +83,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="20dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="24dp"
             app:cardElevation="8dp">
 
@@ -123,7 +124,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Today's Wellness Score"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="20sp"
                                 android:textStyle="bold" />
 
@@ -135,7 +136,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="6dp"
                             android:text="Every small step counts towards wellness"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="13sp"
                             android:textStyle="italic"
                             android:alpha="0.8" />
@@ -162,7 +163,7 @@
                             android:layout_width="120dp"
                             android:layout_height="120dp"
                             app:indicatorColor="@color/accent_amber"
-                            app:trackColor="@color/primary_background"
+                            app:trackColor="?attr/colorSurfaceVariant"
                             app:indicatorSize="120dp"
                             app:trackThickness="12dp" />
 
@@ -187,7 +188,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="2dp"
                                 android:text="Complete"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="10sp"
                                 android:alpha="0.7" />
 
@@ -222,7 +223,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
                                 android:text="Habits"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="14sp" />
 
                             <TextView
@@ -256,7 +257,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
                                 android:text="Mood"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="14sp" />
 
                             <TextView
@@ -289,7 +290,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_weight="1"
                                 android:text="Hydration"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="14sp" />
 
                             <TextView
@@ -337,7 +338,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="8dp"
                 android:layout_weight="1"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -370,7 +371,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="Habits"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="12sp" />
 
                     <ProgressBar
@@ -380,7 +381,7 @@
                         android:layout_height="4dp"
                         android:layout_marginTop="8dp"
                         android:progressTint="@color/primary_blue"
-                        android:progressBackgroundTint="@color/primary_background" />
+                        android:progressBackgroundTint="?attr/colorSurfaceVariant" />
 
                 </LinearLayout>
 
@@ -392,7 +393,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:layout_weight="1"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -425,7 +426,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="Glasses"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="12sp" />
 
                     <ProgressBar
@@ -435,7 +436,7 @@
                         android:layout_height="4dp"
                         android:layout_marginTop="8dp"
                         android:progressTint="@color/primary_blue"
-                        android:progressBackgroundTint="@color/primary_background" />
+                        android:progressBackgroundTint="?attr/colorSurfaceVariant" />
 
                 </LinearLayout>
 
@@ -448,7 +449,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="20dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="4dp">
 
@@ -468,7 +469,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Today's Mood"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -487,7 +488,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="0 entries today"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="12sp" />
 
                 </LinearLayout>
@@ -519,7 +520,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="4dp">
 
@@ -548,7 +549,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="Daily Habits"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -569,7 +570,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:text="0 of 0 habits completed"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="14sp" />
 
                 <ProgressBar
@@ -600,7 +601,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="4dp">
 
@@ -629,7 +630,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="Hydration Goal"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -650,7 +651,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:text="0 of 8 glasses consumed"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="14sp" />
 
                 <ProgressBar
@@ -683,7 +684,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Goal: 8 glasses"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="12sp" />
 
                 </LinearLayout>

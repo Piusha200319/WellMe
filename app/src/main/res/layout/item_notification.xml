@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:layout_marginBottom="8dp"
-    app:cardBackgroundColor="@color/white"
+    app:cardBackgroundColor="?attr/colorSurface"
     app:cardCornerRadius="12dp"
     app:cardElevation="2dp">
 
@@ -52,7 +52,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="10:30"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="12sp" />
 
             </LinearLayout>
@@ -64,7 +64,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="Notification message content goes here"
-                android:textColor="@color/text_light"
+                android:textColor="?android:attr/textColorPrimary"
                 android:textSize="14sp" />
 
             <!-- Date -->
@@ -74,7 +74,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="Today"
-                android:textColor="@color/text_light"
+                android:textColor="?android:attr/textColorPrimary"
                 android:textSize="12sp" />
 
         </LinearLayout>

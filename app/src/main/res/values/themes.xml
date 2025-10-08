@@ -10,29 +10,37 @@
         <item name="colorOnSecondary">@color/white</item>
         <item name="colorAccent">@color/accent_amber</item>
         <item name="android:colorBackground">@color/primary_background</item>
-        <item name="colorOnBackground">@color/text_light</item>
+        <item name="colorOnBackground">@color/text_primary</item>
         <item name="colorSurface">@color/white</item>
-        <item name="colorOnSurface">@color/text_light</item>
-        <item name="colorError">@color/teal_700</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/divider_color</item>
+        <item name="colorOutline">@color/divider_color</item>
+        <item name="colorError">@color/error_red</item>
         <item name="colorOnError">@color/white</item>
     </style>
 
     <!-- Dark Theme -->
     <style name="Theme.WellMeHabitTracker.Dark" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/primary_blue</item>
-        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorSecondary">@color/secondary_blue</item>
-        <item name="colorSecondaryVariant">@color/purple_700</item>
+        <item name="colorSecondary">@color/accent_dark</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
         <item name="colorOnSecondary">@color/white</item>
-        <item name="colorAccent">@color/accent_amber</item>
+        <item name="colorAccent">@color/accent_dark</item>
         <item name="android:colorBackground">@color/background_dark</item>
         <item name="colorOnBackground">@color/text_dark</item>
         <item name="colorSurface">@color/card_background_dark</item>
         <item name="colorOnSurface">@color/text_dark</item>
-        <item name="colorError">@color/teal_700</item>
+        <item name="colorSurfaceVariant">@color/divider_dark</item>
+        <item name="colorOutline">@color/divider_dark</item>
+        <item name="colorError">@color/error_red</item>
         <item name="colorOnError">@color/white</item>
         <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
     </style>
 
     <!-- Dialog Theme -->
@@ -41,9 +49,9 @@
         <item name="colorSecondary">@color/secondary_blue</item>
         <item name="colorAccent">@color/accent_amber</item>
         <item name="android:windowBackground">@color/white</item>
-        <item name="colorOnBackground">@color/text_light</item>
+        <item name="colorOnBackground">@color/text_primary</item>
         <item name="colorSurface">@color/white</item>
-        <item name="colorOnSurface">@color/text_light</item>
+        <item name="colorOnSurface">@color/text_primary</item>
     </style>
 
     <!-- Full Screen Dialog Theme -->
@@ -56,8 +64,22 @@
         <item name="colorSecondary">@color/secondary_blue</item>
         <item name="colorAccent">@color/accent_amber</item>
         <item name="android:windowBackground">@color/white</item>
-        <item name="colorOnBackground">@color/text_light</item>
+        <item name="colorOnBackground">@color/text_primary</item>
         <item name="colorSurface">@color/white</item>
-        <item name="colorOnSurface">@color/text_light</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+
+    <!-- Dark Mode Card Style -->
+    <style name="DarkModeCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/dark_surface_2</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+
+    <!-- Dark Mode Button Style -->
+    <style name="DarkModeButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary_dark</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">8dp</item>
     </style>
 </resources>

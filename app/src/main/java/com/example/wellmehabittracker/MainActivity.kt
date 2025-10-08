@@ -10,6 +10,7 @@ import androidx.fragment.app.Fragment
 import com.example.wellmehabittracker.R
 import com.example.wellmehabittracker.databinding.ActivityMainBinding
 import com.example.wellmehabittracker.fragments.*
+import com.example.wellmehabittracker.managers.OnboardingNavigationManager
 
 /**
  * MainActivity - The main activity that hosts all fragments
@@ -19,6 +20,7 @@ import com.example.wellmehabittracker.fragments.*
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
+    private lateinit var onboardingNavigationManager: OnboardingNavigationManager
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -29,10 +31,13 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        // Initialize onboarding navigation manager
+        onboardingNavigationManager = OnboardingNavigationManager(supportFragmentManager)
+
         // Check if user is logged in
         if (!isUserLoggedIn()) {
             hideBottomNavigation()
-            loadFragment(OnboardingFragment())
+            onboardingNavigationManager.startOnboarding()
         } else {
             showBottomNavigation()
             setupBottomNavigation()

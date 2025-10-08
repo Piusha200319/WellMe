@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_light"
+    android:background="?android:attr/colorBackground"
     android:padding="16dp">
 
     <LinearLayout
@@ -15,9 +15,10 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
             android:layout_marginBottom="24dp"
             android:text="Profile"
-            android:textColor="@color/text_light"
+            android:textColor="?android:attr/textColorPrimary"
             android:textSize="24sp"
             android:textStyle="bold" />
 
@@ -26,7 +27,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="16dp"
             app:cardElevation="4dp">
 
@@ -64,7 +65,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="16dp"
                     android:text="User Name"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="20sp"
                     android:textStyle="bold" />
 
@@ -86,7 +87,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="12dp"
             app:cardElevation="2dp">
 
@@ -101,7 +102,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="12dp"
                     android:text="Account Settings"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="16sp"
                     android:textStyle="bold" />
 
@@ -132,14 +133,14 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Edit Profile"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="16sp" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Update your personal information"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -179,14 +180,14 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Change Password"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="16sp" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Update your account password"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -208,7 +209,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
-            app:cardBackgroundColor="@color/white"
+            app:cardBackgroundColor="?attr/colorSurface"
             app:cardCornerRadius="12dp"
             app:cardElevation="2dp">
 
@@ -223,7 +224,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="12dp"
                     android:text="Your Progress"
-                    android:textColor="@color/text_light"
+                    android:textColor="?android:attr/textColorPrimary"
                     android:textSize="16sp"
                     android:textStyle="bold" />
 
@@ -251,7 +252,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Days Streak"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -275,7 +276,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Habits Completed"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="12sp" />
 
                     </LinearLayout>
@@ -299,7 +300,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Mood Entries"
-                            android:textColor="@color/text_light"
+                            android:textColor="?android:attr/textColorPrimary"
                             android:textSize="12sp" />
 
                     </LinearLayout>

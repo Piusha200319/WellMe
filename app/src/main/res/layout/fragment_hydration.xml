@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/primary_background">
+    android:background="?android:attr/colorBackground">
 
     <ScrollView
         android:layout_width="match_parent"
@@ -20,6 +20,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
                 android:layout_marginBottom="24dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
@@ -34,7 +35,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Hydration Tracker"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="28sp"
                         android:textStyle="bold" />
 
@@ -44,7 +45,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="Water is life's matter and matrix"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="14sp"
                         android:textStyle="italic" />
 
@@ -79,7 +80,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -94,7 +95,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="16dp"
                         android:text="Today's Progress"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -115,7 +116,7 @@
                                 android:layout_width="140dp"
                                 android:layout_height="140dp"
                                 app:indicatorColor="@color/primary_blue"
-                                app:trackColor="@color/primary_background"
+                                app:trackColor="?attr/colorSurfaceVariant"
                                 app:indicatorSize="140dp"
                                 app:trackThickness="12dp" />
 
@@ -153,7 +154,7 @@
                                         android:layout_gravity="bottom"
                                         android:layout_marginBottom="6dp"
                                         android:text="/ 8"
-                                        android:textColor="@color/text_light"
+                                        android:textColor="?android:attr/textColorPrimary"
                                         android:textSize="16sp" />
 
                                 </LinearLayout>
@@ -162,7 +163,7 @@
                                     android:layout_width="wrap_content"
                                     android:layout_height="wrap_content"
                                     android:text="glasses"
-                                    android:textColor="@color/text_light"
+                                    android:textColor="?android:attr/textColorPrimary"
                                     android:textSize="12sp" />
 
                             </LinearLayout>
@@ -188,7 +189,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
                                     android:text="Progress"
-                                    android:textColor="@color/text_light"
+                                    android:textColor="?android:attr/textColorPrimary"
                                     android:textSize="14sp" />
 
                                 <TextView
@@ -209,7 +210,7 @@
                                 android:layout_height="8dp"
                                 android:layout_marginBottom="16dp"
                                 android:progressTint="@color/primary_blue"
-                                android:progressBackgroundTint="@color/primary_background" />
+                                android:progressBackgroundTint="?attr/colorSurfaceVariant" />
 
                             <LinearLayout
                                 android:layout_width="match_parent"
@@ -222,7 +223,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
                                     android:text="Remaining"
-                                    android:textColor="@color/text_light"
+                                    android:textColor="?android:attr/textColorPrimary"
                                     android:textSize="14sp" />
 
                                 <TextView
@@ -246,7 +247,7 @@
                                     android:layout_height="wrap_content"
                                     android:layout_weight="1"
                                     android:text="Daily Goal"
-                                    android:textColor="@color/text_light"
+                                    android:textColor="?android:attr/textColorPrimary"
                                     android:textSize="14sp" />
 
                                 <TextView
@@ -308,7 +309,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -323,7 +324,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="16dp"
                         android:text="Water Intake Tracker"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -347,7 +348,7 @@
                         android:layout_gravity="center"
                         android:layout_marginTop="12dp"
                         android:text="Tap glasses to track your intake"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="12sp" />
 
                 </LinearLayout>
@@ -359,7 +360,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="100dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -374,7 +375,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="16dp"
                         android:text="Weekly Progress"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 

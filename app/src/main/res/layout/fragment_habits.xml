@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/primary_background">
+    android:background="?android:attr/colorBackground">
 
     <!-- Main Content -->
     <ScrollView
@@ -21,6 +21,7 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
                 android:layout_marginBottom="24dp"
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
@@ -35,7 +36,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Habits"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="28sp"
                         android:textStyle="bold" />
 
@@ -44,7 +45,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="Track your daily wellness habits"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="14sp" />
 
                 </LinearLayout>
@@ -78,7 +79,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -92,7 +93,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Daily Progress"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -102,7 +103,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
                         android:text="0/1 habits completed"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="14sp" />
 
                     <TextView
@@ -124,7 +125,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="?attr/colorSurface"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="4dp">
 
@@ -138,7 +139,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Weekly Progress"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="18sp"
                         android:textStyle="bold" />
 
@@ -168,7 +169,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Completed"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="12sp" />
 
                         </LinearLayout>
@@ -193,7 +194,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Day Streak"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="12sp" />
 
                         </LinearLayout>
@@ -218,7 +219,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Avg Progress"
-                                android:textColor="@color/text_light"
+                                android:textColor="?android:attr/textColorPrimary"
                                 android:textSize="12sp" />
 
                         </LinearLayout>
@@ -230,7 +231,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
                         android:text="This Week's Progress"
-                        android:textColor="@color/text_light"
+                        android:textColor="?android:attr/textColorPrimary"
                         android:textSize="14sp"
                         android:textStyle="bold" />
 

@@ -1,37 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- New Blue Wellness Theme Colors -->
-    <!-- 60% Primary - Background/Base: Soft sky blue -->
-    <color name="primary_background">#EAF6FF</color>
-    <color name="background_light">#EAF6FF</color>
+    <!-- New Green Wellness Theme Colors -->
+    <!-- 60% Primary - Background/Base: Light green and white -->
+    <color name="primary_background">#F0F9F0</color> <!-- Very light green background -->
+    <color name="background_light">#FAFCFA</color> <!-- Almost white with green tint -->
     
-    <!-- 30% Secondary - Main UI Elements/Cards/Buttons: Vibrant medium blue -->
-    <color name="primary_blue">#1E88E5</color>
-    <color name="secondary_blue">#1E88E5</color>
-    <color name="card_background">#1E88E5</color>
-    <color name="button_primary">#1E88E5</color>
+    <!-- 30% Secondary - Main UI Elements/Cards/Buttons: Vibrant teal green -->
+    <color name="primary_blue">#00C896</color> <!-- Changed from blue to green -->
+    <color name="secondary_blue">#26D0A4</color> <!-- Lighter teal green -->
+    <color name="card_background">#FFFFFF</color> <!-- Pure white for cards -->
+    <color name="button_primary">#00C896</color> <!-- Button green -->
     
-    <!-- 10% Accent - Highlights/Progress/Icons: Warm amber -->
-    <color name="accent_amber">#FFC107</color>
-    <color name="accent_gold">#FFC107</color>
-    <color name="progress_color">#FFC107</color>
-    <color name="highlight_color">#FFC107</color>
+    <!-- 10% Accent - Highlights/Progress/Icons: Bright accent green -->
+    <color name="accent_amber">#00E5A0</color> <!-- Changed from amber to bright green -->
+    <color name="accent_gold">#00E5A0</color> <!-- Bright accent green -->
+    <color name="progress_color">#00E5A0</color> <!-- Progress green -->
+    <color name="highlight_color">#00B377</color> <!-- Darker green highlight -->
     
-    <!-- Dark Mode Colors -->
-    <color name="background_dark">#0D1B2A</color>
-    <color name="card_background_dark">#1A365D</color>
-    <color name="text_light">#1A202C</color>
-    <color name="text_dark">#FFFFFF</color>
-    <color name="text_secondary_dark">#A0AEC0</color>
-    <color name="divider_dark">#2D3748</color>
+    <!-- Dark Mode Colors (Ultra Eye-friendly & Beautiful) -->
+    <color name="background_dark">#121212</color> <!-- True Material Design dark background -->
+    <color name="card_background_dark">#1E1E1E</color> <!-- Soft elevated surface -->
+    <color name="surface_dark">#242424</color> <!-- Higher elevation surface -->
+    <color name="text_light">#1A1A1A</color> <!-- Very dark gray text for light mode -->
+    <color name="text_dark">#E1E1E1</color> <!-- Soft off-white text (not pure white) -->
+    <color name="text_secondary_dark">#B3B3B3</color> <!-- Medium gray text -->
+    <color name="text_hint_dark">#808080</color> <!-- Subtle hint text -->
+    <color name="divider_dark">#2C2C2C</color> <!-- Subtle divider -->
+    <color name="primary_dark">#4CAF50</color> <!-- Softer green for dark mode -->
+    <color name="accent_dark">#66BB6A</color> <!-- Gentle accent green -->
     
-    <!-- Material Design Colors -->
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#1E88E5</color>
-    <color name="purple_700">#1565C0</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="facebook_blue">#1877F2</color>
+    <!-- Material Design Colors (Updated to Green Theme) -->
+    <color name="purple_200">#A0E5C4</color> <!-- Light green -->
+    <color name="purple_500">#00C896</color> <!-- Primary green -->
+    <color name="purple_700">#00B377</color> <!-- Dark green -->
+    <color name="teal_200">#00E5A0</color> <!-- Bright green -->
+    <color name="teal_700">#00A66B</color> <!-- Darker green -->
+    <color name="facebook_blue">#1877F2</color> <!-- Keep Facebook blue -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    
+    <!-- Additional Green Theme Colors -->
+    <color name="text_primary">#1A1A1A</color> <!-- Very dark gray -->
+    <color name="text_secondary">#666666</color> <!-- Medium gray -->
+    <color name="text_hint">#999999</color> <!-- Light gray -->
+    <color name="success_green">#00C896</color> <!-- Success green -->
+    <color name="error_red">#FF5252</color> <!-- Error red -->
+    <color name="warning_orange">#FFA726</color> <!-- Warning orange -->
+    <color name="divider_color">#E8F5E8</color> <!-- Light green divider -->
+    <color name="shadow_color">#1A000000</color> <!-- Subtle shadow -->
+    <color name="ripple_color">#1A00C896</color> <!-- Green ripple effect -->
+    
+    <!-- Dark Mode Specific Overrides -->
+    <color name="dark_surface_1">#1E1E1E</color> <!-- Elevation 1dp -->
+    <color name="dark_surface_2">#232323</color> <!-- Elevation 2dp -->
+    <color name="dark_surface_3">#252525</color> <!-- Elevation 3dp -->
+    <color name="dark_surface_4">#272727</color> <!-- Elevation 4dp -->
+    <color name="dark_surface_6">#2C2C2C</color> <!-- Elevation 6dp -->
+    <color name="dark_surface_8">#2E2E2E</color> <!-- Elevation 8dp -->
 </resources>

@@ -94,7 +94,7 @@
             android:id="@+id/expanded_actions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/primary_background"
+            android:background="?android:attr/colorBackground"
             android:orientation="horizontal"
             android:padding="12dp"
             android:visibility="gone">
