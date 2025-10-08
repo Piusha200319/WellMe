@@ -27,7 +27,7 @@ class HabitFormDialog : DialogFragment() {
     
     private var existingHabit: Habit? = null
     private var selectedCategory = "General"
-    private var selectedColor = "#1E88E5"
+    private var selectedColor = "#1E88E5" // Fixed color, no selection
     private var targetCount = 1
     private var onHabitSaved: ((Habit) -> Unit)? = null
     
@@ -53,7 +53,6 @@ class HabitFormDialog : DialogFragment() {
         
         setupUI()
         setupCategoryButtons()
-        setupColorSelection()
         setupTargetCounter()
         setupActionButtons()
         
@@ -113,35 +112,7 @@ class HabitFormDialog : DialogFragment() {
         }
     }
 
-    private fun setupColorSelection() {
-        val colorViews = listOf(
-            binding.colorBlue to "#1E88E5",
-            binding.colorGreen to "#4CAF50",
-            binding.colorOrange to "#FFC107",
-            binding.colorPurple to "#9C27B0",
-            binding.colorRed to "#F44336"
-        )
-        
-        colorViews.forEach { (view, color) ->
-            view.setOnClickListener {
-                selectColor(color, colorViews)
-            }
-        }
-        
-        // Select default color
-        selectColor("#1E88E5", colorViews)
-    }
-
-    private fun selectColor(
-        color: String,
-        colorViews: List<Pair<View, String>>
-    ) {
-        selectedColor = color
-        
-        colorViews.forEach { (view, viewColor) ->
-            view.isSelected = (viewColor == color)
-        }
-    }
+    // Color selection removed - using fixed color
 
     private fun setupTargetCounter() {
         binding.tvTargetCount.text = targetCount.toString()
@@ -181,7 +152,6 @@ class HabitFormDialog : DialogFragment() {
         
         // Update UI to reflect loaded values
         setupCategoryButtons()
-        setupColorSelection()
     }
 
     private fun saveHabit() {

@@ -19,13 +19,15 @@
             android:gravity="center"
             android:orientation="vertical">
 
-            <TextView
-                android:id="@+id/selected_mood_display"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="8dp"
-                android:text="😊"
-                android:textSize="48sp" />
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:src="@drawable/stress_management"
+                android:contentDescription="Mood Icon" />
+
+
 
             <TextView
                 android:layout_width="wrap_content"
@@ -89,11 +91,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="😢"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/terrible"
+                            android:contentDescription="Terrible Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -119,11 +121,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="😔"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/bad"
+                            android:contentDescription="Bad Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -149,11 +151,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="😐"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/okay"
+                            android:contentDescription="Okay Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -189,11 +191,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="🙂"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/good"
+                            android:contentDescription="Good Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -219,11 +221,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="😊"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/great"
+                            android:contentDescription="Great Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -249,11 +251,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="😄"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/amazing"
+                            android:contentDescription="Amazing Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -289,11 +291,11 @@
                         android:clickable="true"
                         android:focusable="true">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="🤩"
-                            android:textSize="32sp" />
+                        <ImageView
+                            android:layout_width="32dp"
+                            android:layout_height="32dp"
+                            android:src="@drawable/fantastic"
+                            android:contentDescription="Fantastic Mood" />
 
                         <TextView
                             android:layout_width="wrap_content"
@@ -375,7 +377,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:layout_weight="1"
-                android:text="✨ Log Mood"
+                android:text="Log Mood"
                 app:backgroundTint="@color/primary_blue"
                 app:icon="@drawable/ic_mood"
                 app:iconTint="@color/white" />

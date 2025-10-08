@@ -64,7 +64,6 @@ class MoodLogDialog : DialogFragment() {
         setupMoodSelectorGrid()
         setupClickListeners()
         populateForm()
-        updateSelectedMoodDisplay()
     }
 
     private fun setupMoodSelectorGrid() {
@@ -81,7 +80,6 @@ class MoodLogDialog : DialogFragment() {
     private fun selectMood(emoji: String, name: String, selectedView: View) {
         selectedMoodEmoji = emoji
         selectedMoodName = name
-        updateSelectedMoodDisplay()
         highlightSelectedMood(selectedView)
     }
 
@@ -106,9 +104,6 @@ class MoodLogDialog : DialogFragment() {
         }
     }
 
-    private fun updateSelectedMoodDisplay() {
-        binding.selectedMoodDisplay.text = selectedMoodEmoji
-    }
 
     private fun highlightSelectedMood(selectedView: View) {
         // Clear all selections

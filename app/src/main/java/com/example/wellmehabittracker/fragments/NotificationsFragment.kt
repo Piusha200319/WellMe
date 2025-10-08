@@ -133,6 +133,12 @@ class NotificationsFragment : Fragment() {
         }
     }
 
+    override fun onResume() {
+        super.onResume()
+        // Update notifications when returning to this fragment
+        loadNotifications()
+    }
+
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null

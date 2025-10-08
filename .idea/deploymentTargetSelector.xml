@@ -4,10 +4,10 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2025-10-01T02:36:00.473841900Z">
+        <DropdownSelection timestamp="2025-10-08T17:55:37.710326400Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\Piusha\.android\avd\Pixel_7.avd" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\Piusha\.android\avd\Medium_Phone.avd" />
             </handle>
           </Target>
         </DropdownSelection>

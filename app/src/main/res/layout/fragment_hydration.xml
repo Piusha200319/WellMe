@@ -284,7 +284,7 @@
                     android:layout_weight="1"
                     android:text="Daily Goal"
                     android:textSize="14sp"
-                    app:backgroundTint="@color/secondary_blue"
+                    app:backgroundTint="@color/primary_blue"
                     app:cornerRadius="12dp"
                     app:icon="@drawable/ic_target"
                     app:iconTint="@color/white" />
@@ -297,7 +297,7 @@
                     android:layout_weight="1"
                     android:text="Set Reminder"
                     android:textSize="14sp"
-                    app:backgroundTint="@color/accent_amber"
+                    app:backgroundTint="@color/primary_blue"
                     app:cornerRadius="12dp"
                     app:icon="@drawable/ic_alarm"
                     app:iconTint="@color/white" />
@@ -370,23 +370,39 @@
                     android:orientation="vertical"
                     android:padding="20dp">
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <LinearLayout
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="16dp"
-                        android:text="Weekly Progress"
-                        android:textColor="?android:attr/textColorPrimary"
-                        android:textSize="18sp"
-                        android:textStyle="bold" />
+                        android:layout_marginBottom="8dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="📊 Weekly Progress"
+                            android:textColor="?android:attr/textColorPrimary"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Last 7 days"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
 
                     <!-- Chart Container -->
                     <LinearLayout
                         android:layout_width="match_parent"
-                        android:layout_height="120dp"
+                        android:layout_height="140dp"
                         android:layout_marginTop="8dp"
                         android:background="@drawable/chart_background"
                         android:orientation="horizontal"
-                        android:padding="12dp"
+                        android:padding="16dp"
                         android:gravity="bottom">
 
                         <!-- Chart bars will be added programmatically -->
@@ -422,19 +438,15 @@
 
     </ScrollView>
 
-    <!-- Floating Add Glass Button -->
-    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/btn_add_glass"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
-        android:text="+ Add Glass"
-        android:textColor="@color/white"
-        android:textSize="16sp"
-        android:textStyle="bold"
+        android:src="@drawable/ic_add"
         app:backgroundTint="@color/primary_blue"
-        app:icon="@drawable/ic_water_drop"
-        app:iconTint="@color/white" />
+        app:tint="@color/white" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

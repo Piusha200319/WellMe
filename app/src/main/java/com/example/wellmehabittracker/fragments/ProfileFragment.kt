@@ -42,6 +42,7 @@ class ProfileFragment : Fragment() {
         
         loadUserProfile()
         setupClickListeners()
+        updateProgressStats()
     }
 
     /**
@@ -54,10 +55,7 @@ class ProfileFragment : Fragment() {
         binding.tvUserName.text = userName
         binding.tvUserEmail.text = userEmail
         
-        // Set initial letter for avatar
-        if (!userName.isNullOrEmpty()) {
-            binding.tvAvatar.text = userName.first().toString().uppercase()
-        }
+        // Avatar is now an ImageView - no need to set text
     }
 
     /**
@@ -322,6 +320,42 @@ class ProfileFragment : Fragment() {
         parentFragmentManager.beginTransaction()
             .replace(R.id.fragment_container, LoginFragment())
             .commit()
+    }
+
+    /**
+     * Updates the progress stats in real-time
+     */
+    private fun updateProgressStats() {
+        try {
+            // Get habits count
+            val habitsJson = sharedPreferences.getString("habits_list", "[]")
+            val habitsArray = org.json.JSONArray(habitsJson)
+            val habitsCount = habitsArray.length()
+            
+            // Get mood entries count
+            val moodEntriesJson = sharedPreferences.getString("mood_entries", "[]")
+            val moodArray = org.json.JSONArray(moodEntriesJson)
+            val moodCount = moodArray.length()
+            
+            // Get hydration entries count
+            val hydrationJson = sharedPreferences.getString("hydration_entries", "[]")
+            val hydrationArray = org.json.JSONArray(hydrationJson)
+            val hydrationCount = hydrationArray.length()
+            
+            // Update the progress display
+            binding.profileHabitsCount.text = habitsCount.toString()
+            binding.profileMoodsCount.text = moodCount.toString()
+            binding.profileHydrationCount.text = hydrationCount.toString()
+            
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+    
+    override fun onResume() {
+        super.onResume()
+        // Update progress when returning to profile
+        updateProgressStats()
     }
 
     override fun onDestroyView() {

@@ -42,6 +42,7 @@ class SettingsFragment : Fragment() {
         
         setupUI()
         loadSettings()
+        updateWellnessStats()
     }
 
     /**
@@ -122,15 +123,35 @@ class SettingsFragment : Fragment() {
     }
 
     /**
-     * Resets all app data
+     * Resets habits, mood entries, and hydration data while preserving profile and settings
      */
     private fun resetAllData() {
+        // Preserve profile and authentication data
+        val userName = sharedPreferences.getString("user_name", "")
+        val userEmail = sharedPreferences.getString("user_email", "")
+        val userPassword = sharedPreferences.getString("user_password", "")
+        val isLoggedIn = sharedPreferences.getBoolean("is_logged_in", false)
+        val currentUserEmail = sharedPreferences.getString("current_user_email", "")
+        val darkTheme = sharedPreferences.getBoolean("dark_theme", false)
+        
+        // Clear all data
         sharedPreferences.edit().clear().apply()
         
-        Toast.makeText(context, "All data has been reset", Toast.LENGTH_SHORT).show()
+        // Restore profile and authentication data
+        sharedPreferences.edit()
+            .putString("user_name", userName)
+            .putString("user_email", userEmail)
+            .putString("user_password", userPassword)
+            .putBoolean("is_logged_in", isLoggedIn)
+            .putString("current_user_email", currentUserEmail)
+            .putBoolean("dark_theme", darkTheme)
+            .apply()
+        
+        Toast.makeText(context, "Habits, mood entries, and hydration data have been reset", Toast.LENGTH_SHORT).show()
         
         // Refresh the UI
         loadSettings()
+        updateWellnessStats()
     }
 
     /**
@@ -142,6 +163,42 @@ class SettingsFragment : Fragment() {
             .setMessage("WellMe v1.0\n\nYour daily path to balance and wellness.\n\nTrack your habits, log your mood, and stay hydrated with WellMe!")
             .setPositiveButton("OK", null)
             .show()
+    }
+
+    /**
+     * Updates the wellness journey stats in real-time
+     */
+    private fun updateWellnessStats() {
+        try {
+            // Get habits count
+            val habitsJson = sharedPreferences.getString("habits_list", "[]")
+            val habitsArray = org.json.JSONArray(habitsJson)
+            val habitsCount = habitsArray.length()
+            
+            // Get mood entries count
+            val moodEntriesJson = sharedPreferences.getString("mood_entries", "[]")
+            val moodArray = org.json.JSONArray(moodEntriesJson)
+            val moodCount = moodArray.length()
+            
+            // Get hydration entries count
+            val hydrationJson = sharedPreferences.getString("hydration_entries", "[]")
+            val hydrationArray = org.json.JSONArray(hydrationJson)
+            val hydrationCount = hydrationArray.length()
+            
+            // Update the stats display
+            binding.habitsCount.text = habitsCount.toString()
+            binding.moodsCount.text = moodCount.toString()
+            binding.hydrationCount.text = hydrationCount.toString()
+            
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+    
+    override fun onResume() {
+        super.onResume()
+        // Update stats when returning to settings
+        updateWellnessStats()
     }
 
     override fun onDestroyView() {

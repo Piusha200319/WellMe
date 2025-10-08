@@ -22,10 +22,10 @@
 
             <!-- WellMe Logo -->
             <ImageView
-                android:layout_width="60dp"
-                android:layout_height="60dp"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
                 android:layout_marginBottom="16dp"
-                android:src="@drawable/ic_wellme_logo_simple"
+                android:src="@drawable/wellme_logo"
                 android:contentDescription="WellMe Logo" />
 
             <TextView
